@@ -1,0 +1,129 @@
+.search-page {
+    padding: var(--space-8) 0 var(--space-16);
+    min-height: calc(100vh - var(--header-height));
+}
+
+.search-header {
+    margin-bottom: var(--space-8);
+}
+
+.search-header h1 {
+    font-size: var(--text-3xl);
+    margin-bottom: var(--space-6);
+}
+
+.search-form {
+    display: flex;
+    gap: var(--space-4);
+    max-width: 600px;
+}
+
+.search-form .input-wrapper {
+    flex: 1;
+}
+
+.search-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: var(--space-8);
+}
+
+.filters-sidebar {
+    padding: var(--space-6);
+    background: white;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+    height: fit-content;
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-4));
+}
+
+.filters-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-6);
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--color-gray-100);
+}
+
+.filters-header h3 {
+    font-size: var(--text-lg);
+    margin: 0;
+}
+
+.clear-btn {
+    font-size: var(--text-sm);
+    color: var(--color-primary-600);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.filter-group {
+    margin-bottom: var(--space-4);
+}
+
+.results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-6);
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+}
+
+.scheme-skeleton {
+    height: 280px;
+}
+
+.no-results {
+    padding: var(--space-16);
+    text-align: center;
+    background: white;
+    border-radius: var(--radius-xl);
+}
+
+.no-results svg {
+    color: var(--color-gray-300);
+    margin-bottom: var(--space-4);
+}
+
+.no-results h3 {
+    margin-bottom: var(--space-2);
+}
+
+.no-results p {
+    color: var(--color-gray-500);
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+    .search-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .filters-sidebar {
+        position: static;
+    }
+
+    .results-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+}

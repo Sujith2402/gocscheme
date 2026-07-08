@@ -1,0 +1,137 @@
+/**
+ * Sample Government Schemes Data for Demo/Testing
+ * This can be used to seed Firestore for initial development
+ */
+
+export const sampleSchemes = [
+    {
+        name: "PM Kisan Samman Nidhi",
+        description: "Direct income support of ₹6000 per year to farmer families across India. The amount is paid in three equal installments of ₹2000 each.",
+        category: "Agriculture",
+        benefits: "₹6000 per year in three installments directly to bank account. No middlemen involved.",
+        ageRange: { min: 18, max: 100 },
+        incomeRange: { min: 0, max: 200000 },
+        targetGenders: ["All"],
+        targetCategories: ["All"],
+        targetStates: ["All"],
+        documents: ["Aadhaar Card", "Land Records", "Bank Account Details"],
+        applicationProcess: "Apply online through PM-KISAN portal or visit nearest CSC center",
+        officialLink: "https://pmkisan.gov.in",
+        status: "active",
+        views: 15420
+    },
+    {
+        name: "Pradhan Mantri Awas Yojana",
+        description: "Housing for All by 2024. Financial assistance for construction or enhancement of houses for eligible families.",
+        category: "Housing",
+        benefits: "Subsidy up to ₹2.67 lakhs on home loan interest for EWS/LIG/MIG categories.",
+        ageRange: { min: 21, max: 65 },
+        incomeRange: { min: 0, max: 1800000 },
+        targetGenders: ["All"],
+        targetCategories: ["All"],
+        targetStates: ["All"],
+        documents: ["Aadhaar Card", "Income Certificate", "Land Documents", "Bank Statement"],
+        applicationProcess: "Apply through bank or housing finance companies for CLSS benefit",
+        officialLink: "https://pmaymis.gov.in",
+        status: "active",
+        views: 12350
+    },
+    {
+        name: "Sukanya Samriddhi Yojana",
+        description: "Small savings scheme for girl child. High interest savings with tax benefits under 80C.",
+        category: "Women",
+        benefits: "8.2% interest rate, tax benefits, maturity at age 21",
+        ageRange: { min: 0, max: 10 },
+        incomeRange: { min: 0, max: 10000000 },
+        targetGenders: ["Female"],
+        targetCategories: ["All"],
+        targetStates: ["All"],
+        documents: ["Girl Child Birth Certificate", "Parent Aadhaar", "Address Proof"],
+        applicationProcess: "Open account at any Post Office or authorized bank",
+        officialLink: "https://www.indiapost.gov.in",
+        status: "active",
+        views: 8920
+    },
+    {
+        name: "National Scholarship Portal",
+        description: "Single-window digital platform for students to apply for various scholarships from Central and State governments.",
+        category: "Education",
+        benefits: "Scholarships ranging from ₹500 to ₹75,000 depending on course and category",
+        ageRange: { min: 14, max: 35 },
+        incomeRange: { min: 0, max: 800000 },
+        targetGenders: ["All"],
+        targetCategories: ["SC", "ST", "OBC"],
+        targetStates: ["All"],
+        documents: ["Aadhaar Card", "Income Certificate", "Caste Certificate", "Marksheets"],
+        applicationProcess: "Register on NSP portal and apply during scholarship window",
+        officialLink: "https://scholarships.gov.in",
+        status: "active",
+        views: 25680
+    },
+    {
+        name: "Ayushman Bharat PMJAY",
+        description: "World's largest health insurance scheme providing ₹5 lakh coverage per family per year for secondary and tertiary care.",
+        category: "Health",
+        benefits: "₹5 lakh health cover per family per year at empanelled hospitals",
+        ageRange: { min: 0, max: 100 },
+        incomeRange: { min: 0, max: 300000 },
+        targetGenders: ["All"],
+        targetCategories: ["All"],
+        targetStates: ["All"],
+        documents: ["Aadhaar Card", "Ration Card", "PMJAY Eligibility Slip"],
+        applicationProcess: "Check eligibility on mera.pmjay.gov.in and get e-card at CSC",
+        officialLink: "https://pmjay.gov.in",
+        status: "active",
+        views: 34520
+    },
+    {
+        name: "Stand Up India",
+        description: "Bank loans between ₹10 lakh and ₹1 crore for SC/ST and women entrepreneurs for setting up greenfield enterprises.",
+        category: "Employment",
+        benefits: "Collateral-free loans, lower interest rates, 7-year repayment period",
+        ageRange: { min: 18, max: 65 },
+        incomeRange: { min: 0, max: 10000000 },
+        targetGenders: ["Female"],
+        targetCategories: ["SC", "ST"],
+        targetStates: ["All"],
+        documents: ["Aadhaar", "Business Plan", "Caste Certificate", "Identity Proof"],
+        applicationProcess: "Apply at any Scheduled Commercial Bank branch",
+        officialLink: "https://www.standupmitra.in",
+        status: "active",
+        views: 6780
+    },
+    {
+        name: "Karnataka Vidyasiri Scholarship",
+        description: "Post-matric scholarship for students belonging to Scheduled Castes and Scheduled Tribes in Karnataka.",
+        category: "Education",
+        benefits: "Annual scholarship from ₹1,500 to ₹15,000 based on course",
+        ageRange: { min: 15, max: 30 },
+        incomeRange: { min: 0, max: 250000 },
+        targetGenders: ["All"],
+        targetCategories: ["SC", "ST"],
+        targetStates: ["Karnataka"],
+        documents: ["Caste Certificate", "Income Certificate", "Previous Marksheets", "Aadhaar"],
+        applicationProcess: "Apply through SSP portal of Karnataka government",
+        officialLink: "https://ssp.karnataka.gov.in",
+        status: "active",
+        views: 4560
+    },
+    {
+        name: "Mahila Samman Savings Certificate",
+        description: "New savings scheme for women with fixed interest rate of 7.5% and flexible deposit options.",
+        category: "Women",
+        benefits: "7.5% interest rate, maximum deposit ₹2 lakhs, 2-year tenure",
+        ageRange: { min: 18, max: 100 },
+        incomeRange: { min: 0, max: 10000000 },
+        targetGenders: ["Female"],
+        targetCategories: ["All"],
+        targetStates: ["All"],
+        documents: ["Aadhaar Card", "PAN Card", "Passport Photo"],
+        applicationProcess: "Open account at any Post Office",
+        officialLink: "https://www.indiapost.gov.in",
+        status: "active",
+        views: 9870
+    }
+];
+
+export default sampleSchemes;

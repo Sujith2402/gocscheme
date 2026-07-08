@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ⚠️ TEST MODE: Allows anyone with your config to read/write everything.
+    // Use this to confirm your app works, then tighten rules later.
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}
